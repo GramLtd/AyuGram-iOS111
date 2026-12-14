@@ -2155,7 +2155,8 @@ final class PeerInfoHeaderNode: ASDisplayNode {
             }
         }
         
-        if self.isSettings || self.isMyProfile {
+        // The "On server" line is no longer shown.
+        if false {
             // Shown only while the server status is fresh; hidden instead of reporting it unavailable.
             var text = ""
             if let presence = self.ayuServerPresence, let receivedAt = self.ayuPresenceReceivedAt, Date().timeIntervalSince(receivedAt) < 30.0 {
